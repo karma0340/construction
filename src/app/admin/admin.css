@@ -1,0 +1,30 @@
+.admin-container { display: flex; min-height: 100vh; background: #f3f4f6; }
+.admin-sidebar { width: 260px; background: #1a3a5c; color: white; display: flex; flex-direction: column; }
+.admin-logo { padding: 24px; font-size: 20px; font-weight: 800; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.admin-nav { display: flex; flex-direction: column; padding: 20px 0; flex: 1; }
+.admin-nav-link { padding: 12px 24px; color: rgba(255,255,255,0.8); text-decoration: none; font-size: 15px; font-weight: 500; transition: all 0.2s; }
+.admin-nav-link:hover, .admin-nav-link.active { background: rgba(232, 101, 10, 0.2); color: #e8650a; }
+.admin-main { flex: 1; padding: 32px; overflow-y: auto; }
+
+/* Admin Grid System */
+.admin-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 32px; }
+.admin-stat-card { background: white; padding: 24px; border-radius: 12px; border: 1px solid #e5e7eb; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.admin-stat-value { font-size: 32px; font-weight: 800; color: #1a3a5c; margin-bottom: 4px; }
+.admin-stat-label { font-size: 14px; color: #6b7280; font-weight: 500; }
+
+/* Admin Tables */
+.admin-table-container { background: white; border-radius: 12px; border: 1px solid #e5e7eb; overflow: hidden; }
+.admin-table { width: 100%; border-collapse: collapse; text-align: left; }
+.admin-table th { padding: 16px; background: #f8f9fa; font-size: 13px; font-weight: 600; color: #6b7280; text-transform: uppercase; border-bottom: 1px solid #e5e7eb; }
+.admin-table td { padding: 16px; font-size: 14px; color: #1a1a1a; border-bottom: 1px solid #e5e7eb; }
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover { background: #f9fafb; }
+
+/* Admin Utilities */
+.admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.admin-title { font-size: 24px; font-weight: 700; color: #1a3a5c; }
+.admin-btn { padding: 10px 20px; background: #e8650a; color: white; border-radius: 6px; font-weight: 600; font-size: 14px; text-decoration: none; border: none; cursor: pointer; transition: background 0.2s; }
+.admin-btn:hover { background: #c4520a; }
+
+.admin-badge-green { background: #dcfce7; color: #16a34a; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+.admin-badge-red { background: #fee2e2; color: #dc2626; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
