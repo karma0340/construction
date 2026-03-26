@@ -28,3 +28,29 @@
 
 .admin-badge-green { background: #dcfce7; color: #16a34a; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
 .admin-badge-red { background: #fee2e2; color: #dc2626; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+
+/* Responsive Admin Styles */
+@media (max-width: 1024px) {
+  .admin-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .admin-container { flex-direction: column; }
+  .admin-sidebar { width: 100%; height: auto; position: static; }
+  .admin-logo { padding: 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .admin-nav { flex-direction: row; overflow-x: auto; padding: 10px 0; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .admin-nav::-webkit-scrollbar { display: none; }
+  .admin-nav-link { padding: 10px 16px; white-space: nowrap; font-size: 14px; }
+  .admin-main { padding: 20px 16px; }
+  .admin-grid { grid-template-columns: 1fr; gap: 16px; }
+  .admin-header { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .admin-table-container { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .admin-table { min-width: 600px; }
+  .admin-stat-card { padding: 16px; }
+  .admin-stat-value { font-size: 24px; }
+}
+
+@media (max-width: 480px) {
+  .admin-title { font-size: 20px; }
+  .admin-btn { padding: 8px 16px; font-size: 13px; }
+}
